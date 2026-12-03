@@ -16,3 +16,6 @@ comprehensive unit testing.
 
 [Speak Pad](https://github.com/guumbo/SpeakPad) — A Windows text-to-speech
 demo built with WPF and .NET 10.
+
+[μ Librarian](https://github.com/guumbo/MuLibrarian) — A local music library
+and player for Windows and Android, built with .NET MAUI.
