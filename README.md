@@ -1,6 +1,6 @@
-# GuumboWerx
+# Jeff Holodnak is GuumboWerx
 
-Hi, I'm Jeff Holodnak, a Senior Software Engineer with 20+ years of
+I an a Senior Software Engineer with 20+ years of
 experience designing, developing, and maintaining enterprise applications
 across healthcare, financial, and commercial sectors.
 
