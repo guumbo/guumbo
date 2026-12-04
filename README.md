@@ -15,7 +15,7 @@ comprehensive unit testing.
 ## Projects
 
 [Speak Pad](https://github.com/guumbo/SpeakPad) — A Windows text-to-speech
-demo built with WPF and .NET 10.
+app built with WPF and .NET 10 coded 90% by me then upgraded to .Net 10 by GitHub copilot.
 
 [μ Librarian](https://github.com/guumbo/MuLibrarian) — A local music library
-and player for Windows and Android, built with .NET MAUI.
+and player for Windows and Android, built with .NET MAUI and coded entirely by GitHub Copilot.
